@@ -9,5 +9,5 @@
 - move方法是包含英雄的走动以及碰撞检测后的攻击。
 - setTargetPosition方法得到目标敌人的位置
 - Main.ts中新增代码相比较原始项目添加多在createGameScene函数中,setP函数交换双方英雄信息。
-
-
+- 场景的切换与管理借助SceneManager实现.
+- 编辑exml文件时，Scene场景中的子组件可直接设置如horizontalCenter水平居中，以及如top等效果实现自动适配布局(适配于这个Scene)。舞台的缩放另行处理。
